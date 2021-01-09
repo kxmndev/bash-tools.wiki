@@ -1,8 +1,8 @@
 __TOC__
-{:toc}
-TOC {:toc}
 
-### dataset::read
+# dataset
+
+## dataset::read
 
 Read a file converting its contents to an associative array;
 
@@ -23,7 +23,7 @@ for i in ${!X[@]}; do
 done
 ```
 
-### dataset::match
+## dataset::match
 
 Get all the indexes of an associative array starting with the string.
 
